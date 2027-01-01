@@ -1,0 +1,12 @@
+.venv/
+.git/
+.pytest_cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+task-2-ml-framing/
+task-3-feature-engineering/
+task-4-modeling-tuning/
+task-5-nlp-text-classifier/
+customer-churn-training.csv
+responsible-data-card-template.htm

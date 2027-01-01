@@ -1,0 +1,54 @@
+{
+  "model_name": "LogisticRegression",
+  "model_version": "1.0.0",
+  "dataset": "OpenML Telco Customer Churn (data_id=42178)",
+  "selection_criterion": "5-fold StratifiedKFold CV ROC-AUC (validation only)",
+  "trained_at_utc": "2027-01-01T11:05:51.247127+00:00",
+  "sklearn_version": "1.9.1",
+  "raw_features": [
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "decision_policy": {
+    "high_risk_threshold": 0.65,
+    "abstention_low_threshold": 0.4,
+    "classification_threshold": 0.5
+  },
+  "validation_metrics": {
+    "cv_roc_auc": 0.848,
+    "cv_roc_auc_std": 0.0119,
+    "cv_f1": 0.5914,
+    "cv_precision": 0.654,
+    "cv_recall": 0.5405
+  },
+  "test_metrics": {
+    "test_roc_auc": 0.846,
+    "test_pr_auc": 0.659,
+    "test_f1": 0.5908,
+    "test_precision": 0.6601,
+    "test_recall": 0.5348,
+    "test_accuracy": 0.8034,
+    "test_brier_score": 0.1358
+  },
+  "best_params": {
+    "clf__C": 5.0,
+    "clf__class_weight": null
+  }
+}
